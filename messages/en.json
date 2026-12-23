@@ -330,7 +330,14 @@
     "location": "Batumi, Georgia",
     "partnership": "Discuss partnership",
     "copyright": "© 2026 Bananay. Built for regional food logistics.",
-    "bottomTagline": "Bananay Regional distribution infrastructure."
+    "bottomTagline": "Bananay Regional distribution infrastructure.",
+    "cookieSettings": "Cookie settings"
+  },
+  "CookieConsent": {
+    "title": "Visitor statistics",
+    "text": "We use anonymous analytics cookies to understand how this website is used. You can accept or decline.",
+    "accept": "Accept",
+    "decline": "Decline"
   },
   "Map": {
     "loading": "Loading map…",
