@@ -9,6 +9,7 @@ import { FooterLinkColumn } from '@/app/components/footer/FooterLinkColumn';
 import { FooterContactsColumn } from '@/app/components/footer/FooterContactsColumn';
 import { FooterMobileSection } from '@/app/components/footer/FooterMobileSection';
 import { useConfig } from '@/app/lib/useConfig';
+import { openAnalyticsConsentSettings } from '@/app/lib/analytics/consent.js';
 import {
   getFooterAppItems,
   getFooterMobileAboutLinks,
@@ -135,8 +136,15 @@ export function Footer() {
 
           </div>
 
-          <div className="mt-6 border-t border-slate-200/80 pt-3 text-xs text-slate-400">
+          <div className="mt-6 flex flex-col gap-2 border-t border-slate-200/80 pt-3 text-xs text-slate-400 sm:flex-row sm:items-center sm:justify-between">
             <div>{footerBottomText}</div>
+            <button
+              type="button"
+              onClick={openAnalyticsConsentSettings}
+              className="self-start text-xs text-slate-500 transition hover:text-slate-900 sm:self-auto"
+            >
+              {t('cookieSettings')}
+            </button>
           </div>
         </div>
       </footer>
